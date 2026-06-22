@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Trained model (regenerate with train.py)
+*.keras
+*.h5
+
+# TensorFlow Datasets cache
+tensorflow_datasets/
+
+# Environment variables
+.env
